@@ -1,0 +1,329 @@
+/* Reset e Variáveis */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --background: #f3f4f6;
+  --background-card: #ffffff;
+  --background-nav: #ffffff;
+  --color-nav: #1f2937;
+  --border-nav: #a8b9a9;
+  --button-primary: #90d1a8;
+  --button-hover: #65c989;
+  --btn-remove:rgb(231, 169, 169);
+  --btn-remove-hover:rgb(228, 121, 121);
+  --btn-edit: rgb(199, 214, 237);  
+  --btn-edit-hover:rgb(111, 150, 233);
+  --shadow-soft: 0 10px 10px rgba(0, 0, 0, 0.1);
+  --font: 'Poppins', sans-serif;
+}
+/* Corpo */
+body {
+  height: 100vh;
+  background-color: var(--background);
+  font-family: var(--font);
+  color: #111;
+}
+/* Nav Bar */
+body {
+  height: 100vh;
+  background-color: var(--background);
+  font-family: var(--font);
+  color: #111;
+}
+/* Nav Bar */
+.nav-bar {
+  width: 80vw;
+  margin: 1rem calc(50vw - 40vw);
+  background: var(--background-nav);
+  border-radius: .5rem;
+  box-shadow: 0px 3px 15px rgb(108, 128, 108) ;
+  padding: 1rem 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav-bar-ul {
+  display: flex;
+  
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  padding: 1rem;
+}
+.nav-bar-li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 2.3rem;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  transition: background 0.3s, transform 0.2s;
+  cursor: pointer;
+}
+.nav-bar-li img {
+  width: 35px;
+  height: 35px;
+}
+.nav-bar-li:hover {
+  background-color: #e5e7eb;
+}
+/* Título */
+h1 {
+  font-weight: 500;
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-top: 5rem;
+  color: #374151;
+}
+
+.areaNoteReprodution{
+  background: var(--background-card);
+  width: clamp(300px, 40vw, 1000px);
+  margin: 3rem auto;
+  padding: 2rem 1rem;
+  border-radius: 1.5rem;
+  border-bottom: 5px solid var(--border-nav);
+  box-shadow: var(--shadow-soft);
+  padding: 2rem;
+}
+
+.formNoteReprodution {
+  display: flex;
+  width: 20vw;
+  height: auto;
+  margin: 2rem auto;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+label{
+   font-size: 2rem;
+   color: #374151;
+}
+input{
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  font-size: 2rem;
+  padding: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+input:focus {
+  outline: none;
+  border: 1px solid var(--border-nav);
+  box-shadow: 0 0 5px rgba(107, 179, 110, 0.5);
+}
+textarea{
+    font-size: 1.5rem;
+    padding: 2rem;
+    border-radius: .75rem;
+    height: 10rem;
+}
+textarea:focus{
+    outline: none;
+    border: 1px solid var(--border-nav);
+    box-shadow: 0 0 5px rgba(107, 179, 110, 0.5);
+}
+.btnAreaNote{
+    display: block;
+    width: 100%;
+    margin-top: 1rem;
+    font-size: 1.7rem;
+    padding: 1rem;
+    border-radius: .8rem;
+    border: none;
+    background-color: var(--button-primary);
+    box-shadow: var(--shadow-soft);
+    transition: background-color 0.3s, transform 0.2s;
+}
+.btnAreaNote:hover{
+    background-color: var(--button-hover);
+    transform: scale(1.03);
+    cursor: pointer;
+}
+/*Estilizção das notas adicionadas*/
+
+h2{
+  margin: 15rem 0 5rem 0;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 500;
+  font-family: var(--font);
+}
+#notesLocation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start; /* 🔹 alinha os cards pelo topo */
+  gap: 2rem; /* espaço uniforme entre os cards */
+  padding-bottom: 10rem;
+}
+
+.div-main {
+  background-color: var(--background-card);
+  width: clamp(45rem, 30vw, 400px);
+  height: 45rem; /* pode ser fixa ou automática */
+  border-radius: 1rem;
+  padding: 3rem;
+  font-size: 1.8rem;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.otherTopics{
+  margin-top: 2rem;
+  font-weight: 500;
+}
+   
+.btn-edit, .btn-remove, .windowRemove-btn-Confirm, .windowRemove-btn-cancel {
+  
+  font-size: 1.8rem;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: .8rem;
+}
+.btn-edit{
+  background-color: var(--btn-edit);
+  margin: 4rem 0 0 calc(22.5rem - 13rem);
+}
+.btn-edit:hover{
+  transition:  background-color 0.5s, font-size 0.5s ;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  background-color: var(--btn-edit-hover);
+  font-size: 1.9rem;
+}
+.btn-remove, .btn-cancel{
+  background-color: var(--btn-remove);
+  margin: 0 2rem;
+}
+.btn-remove:hover, .btn-cancel:hover{
+  transition:  background-color 0.5s, font-size 0.5s ;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  background-color: var(--btn-remove-hover);
+  font-size: 1.9rem;
+}
+/*Janela de edição*/
+.smoke{
+  position: fixed;
+  top:0%;
+  z-index: 9;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+ 
+}
+.window{
+  position: fixed;
+  left: calc(50% - 16vw);
+  top: 20%;
+  z-index: 10;
+  width: 32vw;
+  height: auto;
+  padding: 1rem 5rem;
+  border-radius: 1rem;
+  background-color: var(--background-card);
+  text-align: center;
+}
+.window #newObservation {
+  text-align: center;
+}
+.label-window, #newObservation{
+  display: grid;
+}
+.label-window{
+  margin: 2rem 3.3vw;
+  text-align: left;
+}
+.input-window, #newObservation{
+  width: 20vw;
+}
+#newObservation{
+  margin-left:  calc((16vw - 5rem) - 10vw);
+}
+.btn-submit, .btn-cancel{
+  margin: 2rem 1rem;
+  text-align: end;
+  font-size: 1.8rem;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: .8rem;
+}
+.btn-submit{
+  background-color: var(--button-primary);
+}
+.btn-submit:hover{
+  transition:  background-color 0.5s, font-size 0.5s ;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  background-color: var(--button-hover);
+  font-size: 1.9rem;
+}
+/* Erros */
+.input-error {
+  border: 2px solid red !important;
+  background-color: rgba(255, 0, 0, 0.1);
+}
+
+.label-error {
+  display: grid;
+  color: red !important;
+  font-size: 2rem;
+}
+
+/*Janelas de confirmação de remoção de item*/
+.windowAlert-smoke {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.2); /* fundo escuro semi-transparente */
+  backdrop-filter: blur(2px);
+  z-index: 150;
+}
+.windowAlert-div, .windowRemove-div {
+  text-align: center;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /*Esse*/
+  z-index: 200;
+  background-color: var(--background-card);
+  width: clamp(300px, 50vw, 700px);
+  padding: 2rem 3rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.windowRemove-div{
+  border-top: 5px solid var(--btn-remove) ;
+}
+.windowRemove-title{
+  margin: 1rem 0 .5rem 0;
+  padding: 1rem;
+}
+.windowRemove-text{
+  margin: 1.25rem;
+  font-size: 2rem;
+  text-align: left;
+}
+.windowRemove-btn-Confirm{
+  margin: 1rem 1.5rem;
+  background-color: var(--btn-remove);
+}
+.windowRemove-btn-Confirm:hover{
+  transition: background-color 0.2s, padding 0.2s;
+  background-color: var(--btn-remove-hover);
+  padding: 1.1rem 1.6rem;
+}
+.windowRemove-btn-cancel{
+  background-color: var(--btn-edit);
+}
+.windowRemove-btn-cancel:hover{
+  transition: background-color 0.2s, padding 0.2s;
+  background-color: var(--btn-edit-hover);
+  padding: 1.1rem 1.6rem;
+}

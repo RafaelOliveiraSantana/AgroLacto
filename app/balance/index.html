@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balanço da Propriedade</title>
+    <link rel="icon" href="../../public/finances-icon.png">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer type="module"></script>
+
+    <!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <!-- Menu -->
+        <nav class="nav-bar">
+            
+            <ul class="nav-bar-ul">
+            
+                <li id="home" class="nav-bar-li"><img src="../../public/home-icon.png" alt="Icone de uma casa">Home</li>
+                <li id="balance" class="nav-bar-li"><img src="../../public/finances-icon.png" alt="Icone de uma calculadora">Balanço da Propriedade</li>
+                <li id="reproduction" class="nav-bar-li"><img src="../../public/cow-ricon.png" alt="Icone de uma vaca">Gestão Reprodutiva</li>
+                <li id="others" class="nav-bar-li"><img src="../../public/anotation-icon.png" alt="Icone de um caderno de anotações">Demais Registros</li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Balanço da Propriedade</h1>
+
+        <section class="areaNoteLiter">
+            <h2>Anotação</h2>
+            <form action="" method="" class="formNoteLiter">
+                <label for="literDay">| Total de litros do dia: *</label>
+                <input type="number" id="literDay">
+                <label for="valueError" id="valueError"></label>
+
+                <label for="priceLiter">| Preço do litro: *</label>
+                <input type="number"  step="0.001" id="priceLiter">
+                <label for="priceError" id="priceError"></label>
+
+                <button type="submit" class="btnAreaNote">Salvar</button>
+
+            </form>
+        </section>
+        <h3>Anotações salvas 💾</h3>
+        <section id="notesLocation"></section>
+        <section class="A-finance">
+            <h3>Central de Operações ⚙️</h3>
+            <ol><strong>Dicas:</strong>
+                <li id="op1">Para obter o valor total arrecadado em um determinado período, selecione os dias que deseja incluir no cálculo e clique no botão verde <strong>Calcular</strong>.</li>
+                <li id="op2">Para limpar o campo onde o valor foi mostrado, clique no botão azul <strong>Limpar</strong>.</li>
+                <li id="op3">Para apagar uma sequências de anotações, selecione-as e clique no botão vermelho <strong>Apagar</strong>.</li>
+            </ol>
+            <p id="A-answer"></p>
+            <button id="btn-calculate">Calcular</button> 
+            <button id="btn-clean">Limpar</button>
+            <button id="btn-remover">Remover</button>
+        </section>
+    </main>
+</body>
+</html>

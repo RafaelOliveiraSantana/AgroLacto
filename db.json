@@ -1,0 +1,36 @@
+{
+  "balance": [
+    {
+      "id": "B_Note-13-11-2025",
+      "title": "Leite do(a) quinta-feira, 13 de novembro de 2025",
+      "literDay": 30,
+      "priceLiter": 1.95,
+      "money": 58.5
+    },
+    {
+      "title": "Leite do(a) sexta-feira, 14 de novembro de 2025",
+      "literDay": "27",
+      "priceLiter": "1.95",
+      "money": 52.65,
+      "id": "B_Note-14-11-2025"
+    },
+    {
+      "id": "B_Note-18-11-2025",
+      "title": "Leite do(a) terça-feira, 18 de novembro de 2025",
+      "literDay": 26,
+      "priceLiter": 1.95,
+      "money": 50.699999999999996
+    }
+  ],
+  "reproduction": [
+    {
+      "id": "Coração-14-11-2025",
+      "title": "Coração",
+      "datePregnancy": "05/05/2025",
+      "dateOfBirth": "sexta-feira, 20 de fevereiro de 2026",
+      "observation": "Sem observações.",
+      "remainingDasys": 97
+    }
+  ],
+  "others": []
+}
